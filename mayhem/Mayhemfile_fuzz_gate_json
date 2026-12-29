@@ -1,0 +1,9 @@
+project: savantenvs/luos_engine
+target: fuzz_gate_json
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_gate_json/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_gate_json
+    libfuzzer: true
+    timeout: 5

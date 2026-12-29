@@ -1,0 +1,9 @@
+project: savantenvs/luos_engine
+target: fuzz_serial_phy
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_serial_phy/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_serial_phy
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,9 @@
+project: savantenvs/luos_engine
+target: fuzz_streaming
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_streaming/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_streaming
+    libfuzzer: true
+    timeout: 5
